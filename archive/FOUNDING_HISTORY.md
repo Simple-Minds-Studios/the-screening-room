@@ -1,0 +1,5 @@
+# Founding history
+
+December 2026, Hart, Michigan. Bart Salazar noticed the visual composition of a performance-art sequence in Urchin (2025), directed by Harris Dickinson, and assembled a three-panel visual study: audience from behind, performer, audience from the front. Bart identified composition as the principal interest and remarked on the unexpected choice of characters attending performance art after taking drugs. Lincoln proposed the reading order/disorder/order and the title Altered States of Attention. The subsequent discussion of music, editing and film technique led to The Screening Room and The Afterimage. These are conversational observations, not claims about the director's intentions. The original study is not reproduced here pending media-rights review.
+
+The 1984 Wild Berry design palette originated in observations of a Pop-Tart breakfast and a television subject's hair. Three other palettes emerged from Christmas photographs, seasonal landscapes and the Urchin visual study. Two HTML prototypes preceded the founding GitHub publication.
